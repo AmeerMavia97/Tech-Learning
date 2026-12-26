@@ -1,0 +1,91 @@
+Note This Process Only For React Native Cli Not Expo
+
+Installation
+First GO On React Native Website And Pickup Link
+Link > Inner Section On Setup Enviroment 
+Then You Can GO ON Window Andriod
+
+1. Pick Download Chocolatey Link And Paste On Your PowerSheel Cmd
+Note: Run On Cmd Adminiteter 
+Using This Link
+Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+
+
+Why Download Choco First
+Because This Will Help me To Download Any Other Packages Like Node Java Etc....
+
+
+2. Then Open Cmd Run Administater
+And Paste This Link:
+choco install -y nodejs-lts microsoft-openjdk17
+Then Check Node And Java Download or Not Using --version Command
+
+3. Download Andriod Studio 
+Open Andriod Studio If This Will Show You Popup So Set Your Path If Not So
+Click On Next Next to install
+Then Open It 
+1. First This Will Show You Email Send Etc.. So Click On Dont Send
+2. Then Click Next
+3. Again Click Next Note Your Install Type Standard Not Custom
+4. Cleck Next 
+5. Aceept Permission And Finish
+
+
+//Andriod Studio
+
+
+After Finish All Step You Will Show Wellcome Studio 
+Click More Actions DropDown 
+And Click On Sdk 
+Then You Will Show Package Details 
+And Check Your Packages
+Check Andriod Sdk Platform 35
+Intel x86_64 Atom System Image
+Same thing Appear On Before Latest Version Mean 15 Latest so this Thing Also Apear On 14 
+
+Then Click Sdk Tools On Upper Tab 
+Then You Will Show Package Details 
+Andriod Sdk Build Tool
+And Check On Latest Version Down 2..3 Mean Latest 36 So Will check 35 ... 34 
+then Andriod Sdk Command Line Tool 
+And Check On Latest Version Down Mean Latest 36 So Will check 35 
+
+Then Check URl On Upper Side Double Check On URL NAME Mean Ameer Mavia So not Apper Gap on name 
+C:\Users\ameer\AppData\Local\Android\Sdk
+Example ameer
+Otherwise This Will Show Multiple Problem 
+
+If Ok So Click On Apply And ok 
+And Waiting For Download
+
+
+//After Done This Create Virtual Device 
+Click On More Action And Click On Virtual Device
+And Click Any Andriod Device 
+And Then Download VanillaIcecream
+
+//SET UP PATH IMPORTANT
+Open ENV Enviroment Varaible 
+Then Click On Enviroment Varaible
+Then Click On New
+And Paste Your Andriod Studio Path
+And ADD NAME ANDROID_HOME EXACT THIS NAME 
+Again This Thing On 2 Part
+
+Then Find Java Path And Add In Java Path
+IF YOU ARE DOWNLOADING ON CHOCOLATEY SO USE THIS PATH
+C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot
+Add THIS THING SAME AS UPPAR 
+
+Then Find Path Varaible And Edit This and Add Varaible
+On Both Card 1 and 2 
+Varaible Name 
+C:\Users\ameer\AppData\Local\Android\Sdk
+C:\Users\ameer\AppData\Local\Android\Sdk\platform-tools
+C:\Users\ameer\AppData\Local\Android\Sdk\emulator
+C:\Users\ameer\AppData\Local\Android\Sdk\build-tools
+C:\Users\ameer\AppData\Local\Android\Sdk\platforms
+C:\Program Files\Microsoft\jdk-17.0.13.11-hotspot\bin   //IF ALREADY EXIST SO OK 
+
+
+

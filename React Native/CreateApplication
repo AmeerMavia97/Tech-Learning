@@ -1,0 +1,15 @@
+Create Folder And Open Cmd On Your Folder
+npx react-native init YourProjectName
+IF Is Not Work And Show Error So Run 
+npx @react-native-community/cli init YourProjectName
+
+//After Create App Open In Vs Code
+
+IF YOUR APP IS NOT START USING npm run start So Run This Command On PowerSheel
+Set-ExecutionPolicy unrestricted
+
+IF Problem On Start App So 
+1. Problem is Facebook id issue 
+[id: 'com.facebook.react.settings']
+This Is Chahe Problem run This Command To Solve This Error
+npm run android --clear-cache

@@ -1,0 +1,4 @@
+GSAP UTILS
+IF YOU USE ANY VARAIBLE IN GSAP SO ADD DEPENDENCY OF USE GSAP
+1. random() Method Give me Random Num Eg random(-500 , 500) So Random Give me Value Between -500 to 500 
+2. Context Safe Help to save my memories  If i not Use this so Website Lag

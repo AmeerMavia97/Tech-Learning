@@ -1,0 +1,31 @@
+
+// =================== TAGS =================== //
+
+// WHATS IS VIEW? 
+// VIEW IS A CONTAINER IF YOU ARE NEED TO WRAP 2 CONTAINER SO YOU CAN USE VIEW INSTEAD OF ( DIV AUR SECTION ) 
+
+// WHAT IF I NEED TO ADD TEXT ON MY APPLICATION 
+// IMAGE 
+
+
+// WHAT IS SAFE AREA VIEW ?
+// SAFE AREA VIEW PROVIDE AUTOMATICALLY PADDING ON TOP NOCH USUALLY ITS USE IN IOS FOR GIVING AUTO PADDING ON TOP FRONT CAMERA SECTION 
+
+
+
+// SCROLL VIEW 
+// ScrollView If You Need to create App Greate then 1 Section So ScrollView Give me Scroll
+// ALSO IF YOU NEED TO STYLE SCROLL VIEW SO WILL NOT ADD CSS ON STYLE YOU NEED contentContainerStype
+// IF YOU NEED HORIZONTAL SCROLL SO JUST ADDD horizontal 
+
+
+// WHATS IS FLAT LIST? 
+
+
+
+
+// ================================= HOOKS ======================
+
+// DARK THEME AND LIGHT THEEM 
+// REACT NATIVE GIVE HOOKS WHICH IS 
+// useColorScheme Its Give Current Mobile Theme 
